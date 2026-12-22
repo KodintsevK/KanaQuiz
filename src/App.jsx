@@ -337,18 +337,16 @@ function App() {
             >
               <span aria-hidden="true">←</span> На главную
             </button>
-            <p className="eyebrow">ВАША ПРАКТИКА</p>
-            <h1>Статистика по буквам</h1>
-          </div>
-
-          <div className="stats-toolbar">
-            <button
-              type="button"
-              className="reset-stats-button"
-              onClick={resetLetterStats}
-            >
-              Сбросить статистику
-            </button>
+            <div className="stats-heading-row">
+              <h1>Статистика по буквам</h1>
+              <button
+                type="button"
+                className="reset-stats-button"
+                onClick={resetLetterStats}
+              >
+                Сбросить статистику
+              </button>
+            </div>
           </div>
 
           {statsStorageError && (
