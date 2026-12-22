@@ -209,8 +209,9 @@ function App() {
 
   const gameOver = errors >= MAX_ERRORS;
   const sortedLetterStats = [...kanaSets.hiragana, ...kanaSets.katakana]
-    .map(({ kana }) => ({
+    .map(({ kana, answers }) => ({
       kana,
+      pronunciation: answers[0],
       correct: letterStats[kana]?.correct || 0,
       incorrect: letterStats[kana]?.incorrect || 0,
       timeouts: letterStats[kana]?.timeouts || 0,
@@ -379,7 +380,10 @@ function App() {
               <tbody>
                 {sortedLetterStats.map((row) => (
                   <tr key={row.kana}>
-                    <th scope="row">{row.kana}</th>
+                    <th scope="row">
+                      <span className="stats-kana-symbol">{row.kana}</span>
+                      <span className="stats-kana-pronunciation">{row.pronunciation}</span>
+                    </th>
                     <td>{row.incorrect}</td>
                     <td>{row.timeouts}</td>
                     <td>{row.correct}</td>
