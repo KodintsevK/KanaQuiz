@@ -33,20 +33,21 @@ const combinations = [
   ["りゃ", "rya"], ["りゅ", "ryu"], ["りょ", "ryo"],
 ];
 
-function makeSet(offset) {
-  return [...basic, ...voiced].map(([kana, ...answers]) => ({
-    kana: String.fromCodePoint(kana.codePointAt(0) + offset) +
-      (kana.length > 1 ? String.fromCodePoint(kana.codePointAt(1) + offset) : ""),
+function makeSet(rows, offset) {
+  return rows.map(([kana, ...answers]) => ({
+    kana: Array.from(kana, (character) =>
+      String.fromCodePoint(character.codePointAt(0) + offset),
+    ).join(""),
     answers,
   }));
 }
 
 export const kanaSets = {
-  hiragana: makeSet(0),
-  katakana: makeSet(0x60),
+  hiragana: makeSet([...basic, ...voiced], 0),
+  katakana: makeSet([...basic, ...voiced], 0x60),
 };
 
-export const modeLabels = {
-  hiragana: "Хирагана",
-  katakana: "Катакана",
+export const combinationSets = {
+  hiragana: makeSet(combinations, 0),
+  katakana: makeSet(combinations, 0x60),
 };
