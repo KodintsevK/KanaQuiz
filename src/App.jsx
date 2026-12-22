@@ -536,7 +536,9 @@ function App() {
             {activeKana && !gameOver && (
               <div
                 key={activeKana.id}
-                className="falling-kana"
+                className={`falling-kana ${
+                  activeKana.kana.length > 1 ? "falling-kana-combination" : ""
+                }`}
                 style={{ "--fall-duration": `${fallDuration}s` }}
                 onAnimationEnd={() => recordMiss(activeKana.id, "", true)}
                 aria-live="polite"

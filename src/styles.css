@@ -51,7 +51,7 @@ button {
   gap: 10px;
   color: var(--ink);
   text-decoration: none;
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 800;
   letter-spacing: 0.09em;
 }
@@ -64,7 +64,7 @@ button {
   border-radius: 9px;
   color: white;
   background: var(--green);
-  font-size: 18px;
+  font-size: 20px;
   letter-spacing: 0;
 }
 
@@ -89,7 +89,7 @@ button {
   border-radius: 5px;
   color: #777d79;
   background: transparent;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 600;
   cursor: pointer;
 }
@@ -105,7 +105,7 @@ button {
 .errors-label,
 .speed-label {
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.13em;
 }
 
@@ -132,7 +132,7 @@ button {
   max-width: 440px;
   margin: 10px 0 0;
   color: #777d79;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.8;
 }
 
@@ -159,14 +159,14 @@ button {
 
 .card-heading h2 {
   margin: 0;
-  font-size: 21px;
+  font-size: 23px;
   font-weight: 700;
   letter-spacing: -0.04em;
 }
 
 .card-kanji {
   color: #dce8df;
-  font-size: 25px;
+  font-size: 27px;
   letter-spacing: -0.12em;
 }
 
@@ -200,9 +200,13 @@ button {
 }
 
 .combination-option {
-  grid-template-columns: 45px 1fr 34px;
+  grid-template-columns: 60px 1fr 34px;
   width: 100%;
   margin-top: 10px;
+}
+
+.combination-option .mode-glyph {
+  white-space: nowrap;
 }
 
 .combination-copy {
@@ -212,30 +216,30 @@ button {
 
 .combination-hint {
   color: #9a9f9b;
-  font-size: 11px;
+  font-size: 13px;
 }
 
 .mode-glyph {
   color: var(--green);
-  font-size: 26px;
+  font-size: 28px;
 }
 
 .mode-name {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
 }
 
 .mode-record {
   color: #9a9f9b;
   font-family: var(--mono);
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.07em;
 }
 
 .mode-record strong {
   margin-left: 4px;
   color: #5e6d63;
-  font-size: 11px;
+  font-size: 13px;
 }
 
 .mode-check {
@@ -246,7 +250,7 @@ button {
   border: 1px solid #dfe4df;
   border-radius: 50%;
   color: #fff;
-  font-size: 11px;
+  font-size: 13px;
   justify-self: end;
   margin-left: 8px;
 }
@@ -268,7 +272,7 @@ button {
   border-radius: 9px;
   color: white;
   background: var(--green);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
   cursor: pointer;
   transition: background 150ms ease, transform 150ms ease;
@@ -289,7 +293,7 @@ button {
   border-radius: 9px;
   color: var(--green);
   background: #fff;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
   cursor: pointer;
   transition: border-color 150ms ease, background 150ms ease;
@@ -303,7 +307,7 @@ button {
 .how-to-play {
   margin: 16px 0 0;
   color: #9a9e99;
-  font-size: 10px;
+  font-size: 12px;
   text-align: center;
 }
 
@@ -314,7 +318,7 @@ kbd {
   color: #6c726e;
   background: #faf9f6;
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
 }
 
 .separator {
@@ -324,7 +328,7 @@ kbd {
 .storage-warning {
   margin: 12px 0 0;
   color: #a3503e;
-  font-size: 12px;
+  font-size: 14px;
   text-align: center;
 }
 
@@ -348,7 +352,7 @@ kbd {
 
 .stats-heading-row h1 {
   margin: 0;
-  font-size: clamp(30px, 5vw, 42px);
+  font-size: clamp(32px, 5vw, 44px);
   letter-spacing: -0.05em;
 }
 
@@ -380,7 +384,7 @@ kbd {
 .stats-table thead th {
   color: #858b85;
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 400;
   letter-spacing: 0.06em;
 }
@@ -406,7 +410,7 @@ kbd {
 
 .stats-table tbody th {
   color: var(--green);
-  font-size: 19px;
+  font-size: 21px;
   font-weight: 500;
 }
 
@@ -414,7 +418,7 @@ kbd {
   margin-left: 9px;
   color: #858b85;
   font-family: var(--mono);
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 400;
 }
 
@@ -437,13 +441,13 @@ kbd {
   border: 0;
   color: #747a75;
   background: transparent;
-  font-size: 12px;
+  font-size: 14px;
   cursor: pointer;
 }
 
 .back-button span {
   margin-right: 5px;
-  font-size: 16px;
+  font-size: 18px;
   vertical-align: -1px;
 }
 
@@ -451,13 +455,13 @@ kbd {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
 }
 
 .game-mode-glyph {
   color: var(--green);
-  font-size: 22px;
+  font-size: 24px;
 }
 
 .score-pill {
@@ -467,14 +471,14 @@ kbd {
   border-radius: 7px;
   color: #89908a;
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.1em;
 }
 
 .score-pill strong {
   margin-left: 6px;
   color: var(--ink);
-  font-size: 14px;
+  font-size: 16px;
 }
 
 .game-stats {
@@ -488,7 +492,7 @@ kbd {
 .errors-label,
 .speed-label {
   color: #9a9e99;
-  font-size: 9px;
+  font-size: 11px;
 }
 
 .errors-label span,
@@ -540,7 +544,7 @@ kbd {
   top: 17px;
   left: 19px;
   color: #a1a79f;
-  font-size: 8px;
+  font-size: 10px;
 }
 
 .falling-kana {
@@ -557,9 +561,14 @@ kbd {
   color: var(--green);
   background: #fff;
   box-shadow: 0 10px 34px rgba(55, 81, 57, 0.11);
-  font-size: 42px;
+  font-size: 44px;
   transform: translateX(-50%);
   animation: kana-fall var(--fall-duration) linear forwards;
+}
+
+.falling-kana-combination {
+  font-size: 34px;
+  white-space: nowrap;
 }
 
 @keyframes kana-fall {
@@ -577,7 +586,7 @@ kbd {
   display: block;
   margin-bottom: 8px;
   color: #969b96;
-  font-size: 9px;
+  font-size: 11px;
 }
 
 .answer-control {
@@ -603,7 +612,7 @@ kbd {
   outline: 0;
   color: var(--ink);
   background: transparent;
-  font-size: 15px;
+  font-size: 17px;
 }
 
 .answer-control input::placeholder {
@@ -616,7 +625,7 @@ kbd {
   border-radius: 7px;
   color: white;
   background: var(--green);
-  font-size: 22px;
+  font-size: 24px;
   cursor: pointer;
 }
 
@@ -630,12 +639,12 @@ kbd {
   gap: 10px;
   margin-top: 9px;
   color: #a0a49f;
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .answer-hint span:last-child {
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.08em;
 }
 
@@ -656,19 +665,19 @@ kbd {
 
 .game-over-mark {
   color: var(--green);
-  font-size: 19px;
+  font-size: 21px;
 }
 
 .game-over h2 {
   margin: 0;
-  font-size: 32px;
+  font-size: 34px;
   letter-spacing: -0.05em;
 }
 
 .game-over p {
   margin: 0;
   color: #858b85;
-  font-size: 17px;
+  font-size: 19px;
 }
 
 .game-over p strong {
@@ -682,7 +691,7 @@ kbd {
 .session-review h3 {
   margin: 4px 0 7px;
   color: #747a75;
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
 }
 
@@ -698,7 +707,7 @@ kbd {
 
 .mistake-list li {
   display: grid;
-  grid-template-columns: 24px minmax(0, 1fr);
+  grid-template-columns: 50px minmax(0, 1fr);
   align-items: center;
   gap: 2px 6px;
   padding: 8px 10px;
@@ -706,13 +715,15 @@ kbd {
   border-radius: 6px;
   background: rgba(255, 255, 255, 0.72);
   color: #777d79;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .mistake-kana {
   grid-row: span 2;
   color: var(--green);
-  font-size: 21px;
+  font-size: 23px;
+  white-space: nowrap;
+  text-align: center;
 }
 
 .mistake-list li > span:last-child {
@@ -775,7 +786,7 @@ kbd {
   }
 
   .stats-heading-row h1 {
-    font-size: 30px;
+    font-size: 32px;
   }
 }
 
@@ -797,8 +808,12 @@ kbd {
     padding: 9px;
   }
 
+  .combination-option {
+    grid-template-columns: 60px 1fr 30px;
+  }
+
   .mode-record {
-    font-size: 7px;
+    font-size: 9px;
   }
 
   .game-field {
